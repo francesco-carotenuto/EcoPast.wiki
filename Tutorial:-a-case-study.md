@@ -26,7 +26,7 @@ First step: running minosse data to create the ecological predictors and select 
     min.occs=3, 
     abiotic.covs=NULL, 
     combine.covs=TRUE, 
-    reduce_covs_by="pca",
+    reduce_covs_by=NULL,
     covs_th=0.95,
     c.size="mean",
     bkg.predictors="presence",
