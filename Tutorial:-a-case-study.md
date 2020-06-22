@@ -38,7 +38,7 @@ First step: running minosse data to create the ecological predictors and select 
     lon_0=NULL,
     lat_0=NULL,
     n.clusters="automatic",
-    seed=625))
+    seed=625)
     spplot(mam_minosse_dat[[2]])
 
 
