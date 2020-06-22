@@ -57,11 +57,14 @@ Second step: running minosse.target by using the output of minosse.data in order
     seed=625)
 
 Extracting the indices that tell about the model's performance
+
     mam_minosse_res$validation 
 
 Generating the polygon of the reconstructed target species' geographic range (which is a raster object in the output of minosse.target)
+
     minosse.poly(mam_minosse_res)
 
 Plotting the results
+
     library(ggplot2)
     minosse.plot(mam_minosse_res)
