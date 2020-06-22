@@ -1,0 +1,67 @@
+By using this script the users can perform MInOSSE with the case studies reported in the main manuscript
+  
+
+WARNING! EcoPast (GPL-2) relies on some functions provided by other packages. Some of these packages cannot be directly installed along with EcoPast because they are distributed under different license types. Please notice, before installing EcoPast, make sure you have installed the following packages:
+SDMTools (last version) available at https://cran.r-project.org/src/contrib/Archive/SDMTools/.
+chronosphere and rangeBuilder, available on CRAN, can be installed by means of the common installation procedure in R.
+
+
+    library(devtools)
+    install.packages(c("chronosphere","rangeBuilder"))
+    install_github("francesco-carotenuto/EcoPast")
+  
+    library(EcoPast)
+    data(lgm)
+    library(raster)
+    raster(system.file("exdata/prediction_ground.gri", package="EcoPast"))->prediction_ground
+
+# Geographic range reconstruction of Mummuthus primigeniuis in Eurasia from 24 kya to 14 kya
+First step: running minosse data to create the ecological predictors and select apart the target species occurrences
+
+    mam_minosse_dat<-minosse.data(
+    obj=lgm, 
+    species_name="Mammuthus_primigenius", 
+    domain=NULL,
+    coc.by="cell",
+    min.occs=3, 
+    abiotic.covs=NULL, 
+    combine.covs=TRUE, 
+    reduce_covs_by="pca",
+    covs_th=0.95,
+    c.size="mean",
+    bkg.predictors="presence",
+    min.bkg=100,
+    sampling.by.distance=TRUE,
+    prediction.ground=prediction_ground,
+    crop.by.mcp=FALSE,
+    projection=NULL,
+    lon_0=NULL,
+    lat_0=NULL,
+    n.clusters="automatic",
+    seed=625))
+    spplot(mam_minosse_dat[[2]])
+
+
+
+Second step: running minosse.target by using the output of minosse.data in order to reconstruct target species geographic range.
+
+    mam_minosse_res<-minosse.target(
+    resp=mam_minosse_dat[[1]],
+    predictors=mam_minosse_dat[[2]],
+    bkg="presence",
+    min.bkg = 100,
+    n.sims=10,
+    sampling.by.distance=TRUE,
+    n.folds=1,
+    n.sims.clusters="automatic",
+    seed=625)
+
+Extracting the indices that tell about the model's performance
+    mam_minosse_res$validation 
+
+Generating the polygon of the reconstructed target species' geographic range (which is a raster object in the output of minosse.target)
+    minosse.poly(mam_minosse_res)
+
+Plotting the results
+    library(ggplot2)
+    minosse.plot(mam_minosse_res)
