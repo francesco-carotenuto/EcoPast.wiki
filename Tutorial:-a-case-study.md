@@ -5,7 +5,7 @@ WARNING! EcoPast (GPL-2) relies on some functions provided by other packages. So
 SDMTools (last version) available at https://cran.r-project.org/src/contrib/Archive/SDMTools/.
 chronosphere and rangeBuilder, available on CRAN, can be installed by means of the common installation procedure in R.
 
-
+    install.packages("devtools")
     library(devtools)
     install.packages(c("chronosphere","rangeBuilder"))
     install_github("francesco-carotenuto/EcoPast")
