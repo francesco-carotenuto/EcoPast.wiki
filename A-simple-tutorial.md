@@ -15,7 +15,7 @@ chronosphere and rangeBuilder, available on CRAN, can be installed by means of t
     library(raster)
     raster(system.file("exdata/prediction_ground.gri", package="EcoPast"))->prediction_ground
 
-# Geographic range reconstruction of Mummuthus primigeniuis in Eurasia from 24 kya to 14 kya
+# Geographic range reconstruction of _Mummuthus primigeniuis_ in Eurasia from 24 kya to 14 kya
 First step: running minosse data to create the ecological predictors and select apart the target species occurrences
 
     mam_minosse_dat<-minosse.data(
