@@ -6,16 +6,38 @@ chronosphere and rangeBuilder, available on CRAN, can be installed by means of t
 With R versions older than 4.0
 
     install.packages("devtools")
+if you get the following error:
+    Error: package or namespace load failed for ‘devtools’:
+    .onLoad failed in loadNamespace() for 'pkgload', details:
+    call: loadNamespace(i, c(lib.loc, .libPaths()), versionCheck = vI[[i]])
+    error: there is no package called ‘backports’
+You need to install manually packages "pkgload" and "backports" before installing "devtools"
 
 With the R 4.0 or later, you have to install devtools manually from....
 
-    library(devtools)
+    
     install.packages(c("chronosphere","rangeBuilder"))
 
 Installing the package EcoPast from github. EcoPast is the package containing the main functions of MInOSSE method
 
+    library(devtools)
     install_github("francesco-carotenuto/EcoPast")
-    library(EcoPast)
+    
+If you get the following message:
+    These packages have more recent versions available.
+    It is recommended to update all of them.
+    Which would you like to update?
+    1: All                              
+    2: CRAN packages only               
+    3: None                             
+    4: backports (1.1.7 -> 1.1.8) [CRAN]
+    Enter one or more numbers, or an empty line to skip updates:
+
+Please select 0
+
+
+
+library(EcoPast)
     
 Loading the fossil record of the large mammals that lived in Eurasia approximately during the Last Glaciation
 
