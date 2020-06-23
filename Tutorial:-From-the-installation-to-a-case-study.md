@@ -54,8 +54,9 @@ Loading the raster map of Eurasia contours during the Last Glaciation that will 
     seed=625)
     spplot(mam_minosse_dat[[2]])
 
-Explaining the arguments
-
+### Explaining the arguments
+The first argument "obj" allows you to fed minosse.data wuth the fossil dataset that must be prepared as explained in the following link: https://github.com/francesco-carotenuto/EcoPast/wiki/Totorial:-preparing-the-dataset.
+The "species_name" allows you to specify the name of the target species and the alogorithm will automatically set apart its record. "coc.by" allows you to specify if you want to perform the co-occurrence analysis by using any single locality as unit or if you want to consider a cell containing multiple localities as unit of the analysis. With "min.occs" occs you can set the minimum number of occurrences in order to consider a species in the list of valid predictors. 
 
 ## Second step: running minosse.target function with the output of minosse.data in order to reconstruct the target species geographic range.
 
