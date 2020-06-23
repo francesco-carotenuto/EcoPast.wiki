@@ -7,14 +7,15 @@ With R versions older than 4.0
 
     install.packages("devtools")
 if you get the following error:
+
     Error: package or namespace load failed for ‘devtools’:
     .onLoad failed in loadNamespace() for 'pkgload', details:
     call: loadNamespace(i, c(lib.loc, .libPaths()), versionCheck = vI[[i]])
     error: there is no package called ‘backports’
+
 You need to install manually packages "pkgload" and "backports" before installing "devtools"
 
-With the R 4.0 or later, you have to install devtools manually from....
-
+Then you can install "chronosphere" and "rangeBuilder packages
     
     install.packages(c("chronosphere","rangeBuilder"))
 
@@ -38,8 +39,9 @@ If you get the following message:
 Please type 3
 
 
+Then load EcoPast
 
-library(EcoPast)
+    library(EcoPast)
     
 Loading the fossil record of the large mammals that lived in Eurasia approximately during the Last Glaciation
 
