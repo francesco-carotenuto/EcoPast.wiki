@@ -54,7 +54,8 @@ Loading the raster map of Eurasia contours during the Last Glaciation that will 
     seed=625)
     plot(mam_minosse_dat[[2]])
 
-![A plot of the predictor species](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20images/predi.jpg)
+### A plot of the predictor species
+![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20images/predi.jpg)
 
 ## Second step: running minosse.target function with the output of minosse.data in order to reconstruct the target species geographic range.
 
@@ -82,4 +83,5 @@ Plotting the results
     library(ggplot2)
     minosse.plot(mam_minosse_res)
 
-![A very nice plot of the target species distribution (according to the authors...)](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20images/target.jpg)
+### A very nice plot of the target species distribution (according to the authors...)
+![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20images/target.jpg)
