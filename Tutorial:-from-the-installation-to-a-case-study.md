@@ -1,14 +1,13 @@
 # Installation of the packages
   
-WARNING! EcoPast (GPL-2) relies on some functions provided by other packages. Some of these packages cannot be directly installed along with EcoPast because they are distributed under different license types. Please notice, before installing EcoPast, make sure you have installed the following packages:
+WARNING! EcoPast (GPL-2) is the package that include the MInOSSE method and it relies on some functions provided by other packages. Some of these packages cannot be directly installed along with EcoPast because they are distributed under different license types. Please notice, before installing EcoPast, make sure you have installed the following packages:
 SDMTools (last version) available at https://cran.r-project.org/src/contrib/Archive/SDMTools/.
 chronosphere and rangeBuilder, available on CRAN, can be installed by means of the common installation procedure in R.
-
-Installing the necessary packages
+With R versions older than 4.0
 
     install.packages("devtools")
 
-Warning!: If you are using R 4.0 or later versions you need to install devtools manually from....
+With the R 4.0 or later, you have to install devtools manually from....
 
     library(devtools)
     install.packages(c("chronosphere","rangeBuilder"))
