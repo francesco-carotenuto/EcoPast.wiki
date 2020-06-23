@@ -1,6 +1,5 @@
-By using this script the users can perform MInOSSE with the case studies reported in the main manuscript
+# Installation of the packages
   
-
 WARNING! EcoPast (GPL-2) relies on some functions provided by other packages. Some of these packages cannot be directly installed along with EcoPast because they are distributed under different license types. Please notice, before installing EcoPast, make sure you have installed the following packages:
 SDMTools (last version) available at https://cran.r-project.org/src/contrib/Archive/SDMTools/.
 chronosphere and rangeBuilder, available on CRAN, can be installed by means of the common installation procedure in R.
