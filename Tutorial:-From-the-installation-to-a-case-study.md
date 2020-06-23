@@ -55,6 +55,7 @@ Loading the raster map of Eurasia contours during the Last Glaciation that will 
     spplot(mam_minosse_dat[[2]])
 
 
+## Second step: running minosse.target function with the output of minosse.data in order to reconstruct the target species geographic range.
 
     mam_minosse_res<-minosse.target(
     resp=mam_minosse_dat[[1]],
