@@ -8,6 +8,9 @@ chronosphere and rangeBuilder, available on CRAN, can be installed by means of t
 Installing the necessary packages
 
     install.packages("devtools")
+
+Warning!: If you are using R 4.0 or later versions you need to install devtools manually from....
+
     library(devtools)
     install.packages(c("chronosphere","rangeBuilder"))
 
