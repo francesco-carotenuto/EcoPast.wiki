@@ -5,14 +5,24 @@ WARNING! EcoPast (GPL-2) relies on some functions provided by other packages. So
 SDMTools (last version) available at https://cran.r-project.org/src/contrib/Archive/SDMTools/.
 chronosphere and rangeBuilder, available on CRAN, can be installed by means of the common installation procedure in R.
 
+Installing the necessary packages
+
     install.packages("devtools")
     library(devtools)
     install.packages(c("chronosphere","rangeBuilder"))
+
+Installing the package EcoPast from github. EcoPast is the package containing the main functions of MInOSSE method
+
     install_github("francesco-carotenuto/EcoPast")
-  
     library(EcoPast)
+    
+Loading the fossil record of the large mammals that lived in Eurasia approximately during the Last Glaciation
+
     data(lgm)
     library(raster)
+
+Loading the raster map of Eurasia contours during the Last Glaciation that will be used as spatial domain for all the reconstructions
+
     raster(system.file("exdata/prediction_ground.gri", package="EcoPast"))->prediction_ground
 
 # Geographic range reconstruction of _Mummuthus primigeniuis_ in Eurasia from 24 kya to 14 kya
