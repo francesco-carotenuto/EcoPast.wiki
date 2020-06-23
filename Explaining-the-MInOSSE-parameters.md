@@ -1,1 +1,6 @@
-# minosse.data
+# Explaining the arguments
+
+## minosse.data
+The first argument "obj" allows you to fed minosse.data wuth the fossil dataset that must be prepared as explained in the following link: https://github.com/francesco-carotenuto/EcoPast/wiki/Totorial:-preparing-the-dataset.
+The "species_name" allows you to specify the name of the target species and the algorithm will automatically set apart its record. "coc.by" allows you to specify if you want to perform the co-occurrence analysis by using any single locality as unit or if you want to consider a cell containing multiple localities as unit of the analysis. With "min.occs" occs you can set the minimum number of occurrences in order to consider a species in the list of valid predictors. In the case you have any environmental variables you want to use to reconstruct target species distribution, you can provide it in the format of a raster or raster stack with the argument "abiotic.covs". If you set "TRUE" combine.covs, then mionosse.data will gather both biotic and abiotic predictors before performing any procedure of predictors dimensionality. This dimensionality reduction can be specified by the argument "reduce_covs_by" by choosing either "pca", or "vari"
+## Second step: running minosse.target function with the output of minosse.data in order to reconstruct the target species geographic range.
