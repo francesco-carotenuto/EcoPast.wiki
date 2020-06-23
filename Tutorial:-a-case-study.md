@@ -26,7 +26,7 @@ Loading the raster map of Eurasia contours during the Last Glaciation that will 
     raster(system.file("exdata/prediction_ground.gri", package="EcoPast"))->prediction_ground
 
 # Geographic range reconstruction of _Mummuthus primigeniuis_ in Eurasia during the Last Galciation
-First step: running minosse.data function of the package EcoPast to create the ecological predictors and select apart the target species occurrences
+## First step: running minosse.data function of the package EcoPast to create the ecological predictors and select apart the target species occurrences
 
     mam_minosse_dat<-minosse.data(
     obj=lgm, 
@@ -53,7 +53,7 @@ First step: running minosse.data function of the package EcoPast to create the e
 
 
 
-Second step: running minosse.target function with the output of minosse.data in order to reconstruct the target species geographic range.
+## Second step: running minosse.target function with the output of minosse.data in order to reconstruct the target species geographic range.
 
     mam_minosse_res<-minosse.target(
     resp=mam_minosse_dat[[1]],
