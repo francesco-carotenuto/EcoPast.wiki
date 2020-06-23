@@ -82,4 +82,4 @@ Plotting the results
     library(ggplot2)
     minosse.plot(mam_minosse_res)
 
-https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20images/target.jpg
+![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20images/target.jpg)
