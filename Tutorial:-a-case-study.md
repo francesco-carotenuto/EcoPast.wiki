@@ -19,10 +19,10 @@ Installing the package EcoPast from github. EcoPast is the package containing th
 Loading the fossil record of the large mammals that lived in Eurasia approximately during the Last Glaciation
 
     data(lgm)
-    library(raster)
 
 Loading the raster map of Eurasia contours during the Last Glaciation that will be used as spatial domain for all the reconstructions
 
+    library(raster)
     raster(system.file("exdata/prediction_ground.gri", package="EcoPast"))->prediction_ground
 
 # Geographic range reconstruction of _Mummuthus primigeniuis_ in Eurasia from 24 kya to 14 kya
