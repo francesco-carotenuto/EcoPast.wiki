@@ -53,7 +53,7 @@ First step: running minosse.data function of the package EcoPast to create the e
 
 
 
-Second step: running minosse.target by using the output of minosse.data in order to reconstruct target species geographic range.
+Second step: running minosse.target function with the output of minosse.data in order to reconstruct the target species geographic range.
 
     mam_minosse_res<-minosse.target(
     resp=mam_minosse_dat[[1]],
