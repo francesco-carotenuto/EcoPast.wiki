@@ -27,13 +27,15 @@ If you get the following message:
     These packages have more recent versions available.
     It is recommended to update all of them.
     Which would you like to update?
+
     1: All                              
     2: CRAN packages only               
     3: None                             
     4: backports (1.1.7 -> 1.1.8) [CRAN]
+
     Enter one or more numbers, or an empty line to skip updates:
 
-Please select 0
+Please type 3
 
 
 
