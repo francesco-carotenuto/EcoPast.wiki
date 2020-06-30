@@ -7,9 +7,9 @@ With R versions > 4.0
 
     install.packages("backports")
     install.packages("devtools")
-    install.packages(c("chronosphere","rangeBuilder"))
+   # install.packages(c("chronosphere","rangeBuilder"))
     library(devtools)
-    install_github("francesco-carotenuto/EcoPast",force=TRUE)
+    install_github("francesco-carotenuto/EcoPast",force=TRUE,dependencies = TRUE)
     
 If you get the following message:
     These packages have more recent versions available.
