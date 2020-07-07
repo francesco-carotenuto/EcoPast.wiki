@@ -1,6 +1,6 @@
 # Installation of the packages
   
-EcoPast (GPL-2) is the package that includes the MInOSSE method. You need to install it in R software in order to run MInOSSE functions
+EcoPast (GPL-2) is the R software package that includes the MInOSSE method. You need to install it in order to run MInOSSE functions
 
 Instructions for installing EcoPast package with R versions >= 4.0.0
 
