@@ -33,3 +33,5 @@ Then, it shows you the output made by a two-layers stack, with the first includi
 
 
 Mode 2: Setting a geographic extent by interactively drawing a polygon.
+
+![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/ezgif.com-gif-maker.gif)
