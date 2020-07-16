@@ -17,6 +17,7 @@ Setting the geographic extent is very easy and can be useful when the study area
     c(-18,180,6,90)->ext1
 
 Then, we can set this numeric vector as the value of the argument "ext" in the mapofpast function.
+
     library(EcoPast)
     map10<-mapofpast(Ma=10,domain="land",ext=ext1,projection = "laea")
     dev.off()
