@@ -36,6 +36,7 @@ Then, it shows you the output made by a two-layers stack, with the first includi
 
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/ezgif.com-gif-maker.gif)
 
-This output showing the Eurasia Continent selected for the predictions
+
+The output of the mapofpast function showing, on the left, the prediction ground and, on the right, the DEM of the Eurasia Continent.
 
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/interactive_dem.jpg)
