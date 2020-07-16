@@ -36,7 +36,7 @@ Then, it shows you the output made by a two-layers stack, with the first includi
 
     map10<-mapofpast(Ma=10,domain="land",projection = "laea")
 
-Draw a polygon's vertices enclosing your study area by clicking on the map with the mouse left button and then press "Esc" on the keyboard to complete the drawing procedure
+Draw a polygon's vertices enclosing your study area by clicking on the map with the left button of your mouse and then press "Esc" on the keyboard to complete the drawing procedure.
  
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/ezgif.com-gif-maker.gif)
 
