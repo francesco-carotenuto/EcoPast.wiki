@@ -1,5 +1,5 @@
 In this example we will show how to use perform MInOSSE with a deep time species and how using a very useful function to generate a prediction ground of the past.
-
+We are going to model the spatial distribution of the extinct mammal species  during a 2 million years time window from 9 to 10 million years ago. 
 
     install.packages("RCurl")
     library(RCurl)
