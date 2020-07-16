@@ -1,5 +1,5 @@
-In this example we will show how to use perform MInOSSE with a deep time species and how using a very useful function to generate a prediction ground of the past.
-We are going to model the spatial distribution of the extinct mammal species _Deinotherium giganteum_ during a 2 million years time window from 9 to 11 million years ago. 
+In this example we will show how to run MInOSSE with a deep time fossil species and how using the mapofpast function in order to generate a past world map to be used as geographic domain for predictions.
+We are going to model the spatial distribution of the extinct mammal species _Deinotherium giganteum_ during a 2 million years time window, from 9 to 11 million years ago. 
 First step, download the occurrences dataset
 
     install.packages("RCurl")
