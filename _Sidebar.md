@@ -1,1 +1,0 @@
-[Tutorial: from the installation to a case study](https://github.com/francesco-carotenuto/EcoPast/wiki/Tutorial:-from-the-installation-to-a-case-study)
