@@ -13,3 +13,10 @@ In this example we will show how to use perform MInOSSE with a deep time species
 
  
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/extent.jpg)
+
+
+
+
+
+
+![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/maps.jpg)
