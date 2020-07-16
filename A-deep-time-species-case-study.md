@@ -76,6 +76,7 @@ Plotting the predictors' maps
 
 
 Predicting the target species spatial distribution
+
     deino_minosse_res<-minosse.target(
     resp=deino_minosse_dat[[1]],
     predictors=deino_minosse_dat[[2]],
