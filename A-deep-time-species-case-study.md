@@ -69,7 +69,10 @@ Creating the ecological predictors
     seed=625)
 
 Plotting the predictors' maps    
+
     plot(deino_minosse_dat[[2]])
+
+![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/deino_predictors.jpg)
 
 
 Predicting the target species spatial distribution
@@ -86,4 +89,7 @@ Predicting the target species spatial distribution
  
 Plotting the target species' distribution map
 
+    Library(ggplot2)
+    minosse.plot(deino_minosse_res)
 
+![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/deino_target.jpg)
