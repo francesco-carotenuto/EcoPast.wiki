@@ -52,7 +52,7 @@ Creating the ecological predictors
     time.overlap=0.72,
     coc.by=NULL,
     min.occs=3, 
-    abiotic.covs=map10$dem, 
+    abiotic.covs=NULL, 
     combine.covs=TRUE, 
     reduce_covs_by=NULL,
     covs_th=0.95,
@@ -68,4 +68,22 @@ Creating the ecological predictors
     n.clusters="automatic",
     seed=625)
 
+Plotting the predictors' maps    
     plot(deino_minosse_dat[[2]])
+
+
+Predicting the target species spatial distribution
+    deino_minosse_res<-minosse.target(
+    resp=deino_minosse_dat[[1]],
+    predictors=deino_minosse_dat[[2]],
+    bkg="presence",
+    min.bkg = 100,
+    n.sims=10,
+    sampling.by.distance=TRUE,
+    n.folds=1,
+    n.sims.clusters="automatic",
+    seed=625)
+ 
+Plotting the target species' distribution map
+
+
