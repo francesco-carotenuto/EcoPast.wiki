@@ -11,7 +11,7 @@ First step, download the occurrences dataset
 Then, we have to create a ground where performing our predictions. By using the function mapofpast included in the package EcoPast we can load in our environment several maps of all the phanerozoic. For this case study we are  going to load the Earth's map of 10 million years ago. In the mapofpast function we have to specify the age of the map expressed in million years unit (10 in this case), if we want to perform prediction onto "land" or "sea", the geographic equal area projection of the map to be produced (see the finctions details to read more about preset projections and formats) and a geographic extent used to specify the continent or the sea portion where to perform all the predictions.
 We can set the geographic extent by two different procedures: by setting a numeric vector including the wgs84 coordinates of the minimum and maximum longitude extension and the minimum and maximum latitude extension, or manually by interactively drawing on a map.
 
-Mode 1: Setting a geographic extent by a numeric vector.
+## Mode 1: Setting a geographic extent by a numeric vector.
 Setting the geographic extent is very easy and can be useful when the study area is less than a continent. The numeric vector can be created as follows: 
 
     c(-18,180,6,90)->ext1
@@ -32,6 +32,6 @@ Then, it shows you the output made by a two-layers stack, with the first includi
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/maps.jpg)
 
 
-Mode 2: Setting a geographic extent by interactively drawing a polygon.
+## Mode 2: Setting a geographic extent by interactively drawing a polygon.
 
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/ezgif.com-gif-maker.gif)
