@@ -8,23 +8,24 @@ First step, download the occurrences dataset
     x <- getURL(URL)
     deino<-read.table(textConnection(x),header=TRUE)
 
-Then, we can load the map of 10 million years ago Earth by using the function mapofpast included in the package EcoPast. By this function we can load in our environment several maps of all the phanerozoic to be used as ground for our predictions. In this function we have to specify the
+Then, we have to create a ground where performing our predictions. By using the function mapofpast included in the package EcoPast we can load in our environment several maps of all the phanerozoic. For this case study we are  going to load the Earth's map of 10 million years ago. In the mapofpast function we have to specify the age of the map expressed in million years unit (10 in this case), if we want to perform prediction onto "land" or "sea", the geographic equal area projection of the map to be produced (see the finctions details to read more about preset projections and formats) and a geographic extent used to specify the continent or the sea portion where to perform all the predictions.
+We can set the geographic extent by two different procedures: by setting a numeric vector including the wgs84 coordinates of the minimum and maximum longitude extension and the minimum and maximum latitude extension, or manually by interactively drawing on a map.
 
-For this reconstruction we are going to select a specific territory to be used as prediction ground. We can do this by creating a numeric vector including the wgs84 coordinates of the minimum and maximum longitude extension and the minimum and maximum latitude extension:
+Mode 1: by setting a numeric vector.
+Setting the geographic extent is very easy and can be useful when the study area is less than a continent. The numeric vector can be created as follows: 
 
     c(-18,180,6,90)->ext1
 
-We can set numeric vector we have just created at the argument "ext" of the mapofpast function.
+Then, we can set this numeric vector as the value of the argument "ext" in the mapofpast function.
     library(EcoPast)
     map10<-mapofpast(Ma=10,domain="land",ext=ext1,projection = "laea")
     dev.off()
 
+At first, this function lets you to inspect the territory of the map intersected by the provided extent
  
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/extent.jpg)
 
-
-
-
+Then, it shows you the output made by a two-layers stack, with the first including prediction ground and the second including a paleo DEM as provided by Scotese, C. R., & Wright, N. (2018). PALEOMAP Paleodigital Elevation Models (PaleoDEMS) for the Phanerozoic.
 
 
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/maps.jpg)
