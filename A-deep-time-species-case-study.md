@@ -1,12 +1,20 @@
 In this example we will show how to use perform MInOSSE with a deep time species and how using a very useful function to generate a prediction ground of the past.
-We are going to model the spatial distribution of the extinct mammal species  during a 2 million years time window from 9 to 10 million years ago. 
+We are going to model the spatial distribution of the extinct mammal species _Deinotherium giganteum_ during a 2 million years time window from 9 to 11 million years ago. 
+First step, download the occurrences dataset
 
     install.packages("RCurl")
     library(RCurl)
     URL <- "https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Data/deino.txt"
     x <- getURL(URL)
     deino<-read.table(textConnection(x),header=TRUE)
+
+Then, we can load the map of 10 million years ago Earth by using the function mapofpast included in the package EcoPast. By this function we can load in our environment several maps of all the phanerozoic to be used as ground for our predictions. In this function we have to specify the
+
+For this reconstruction we are going to select a specific territory to be used as prediction ground. We can do this by creating a numeric vector including the wgs84 coordinates of the minimum and maximum longitude extension and the minimum and maximum latitude extension:
+
     c(-18,180,6,90)->ext1
+
+We can set numeric vector we have just created at the argument "ext" of the mapofpast function.
     library(EcoPast)
     map10<-mapofpast(Ma=10,domain="land",ext=ext1,projection = "laea")
     dev.off()
