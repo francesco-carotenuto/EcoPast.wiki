@@ -40,3 +40,32 @@ Then, it shows you the output made by a two-layers stack, with the first includi
 The output of the mapofpast function showing, on the left, the prediction ground and, on the right, the DEM of the Eurasia Continent.
 
 ![](https://raw.githubusercontent.com/francesco-carotenuto/EcoPast/master/Wiki%20files/Images/interactive_dem.jpg)
+
+
+# Running MInOSSE
+Creating the ecological predictors
+
+    deino_minosse_dat<-minosse.data(
+    obj=deino, 
+    species_name="Deinotherium_giganteum", 
+    domain=NULL,
+    time.overlap=0.72,
+    coc.by=NULL,
+    min.occs=3, 
+    abiotic.covs=map10$dem, 
+    combine.covs=TRUE, 
+    reduce_covs_by=NULL,
+    covs_th=0.95,
+    c.size="mean",
+    bkg.predictors="presence",
+    min.bkg=100,
+    sampling.by.distance=TRUE,
+    prediction.ground=map10$ground,
+    crop.by.mcp=FALSE,
+    projection=NULL,
+    lon_0=NULL,
+    lat_0=NULL,
+    n.clusters="automatic",
+    seed=625)
+
+    plot(deino_minosse_dat[[2]])
