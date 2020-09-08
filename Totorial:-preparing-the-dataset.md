@@ -9,5 +9,4 @@ The fossil record must be provided in the format of a data frame with 5 columns.
     1389             Canis_lupus  33.00 50.10 0.0144   a218
 
 
-[sketchfab]74f714127a8c4211bb1a2cac7195fb1a[/sketchfab]
-    [url=https://sketchfab.com/3d-models/eukaryotic-cell-cross-section-74f714127a8c4211bb1a2cac7195fb1a]Eukaryotic Cell Cross Section[/url] by [url=https://sketchfab.com/Ebers]Ebers[/url] on [url=https://sketchfab.com]Sketchfab[/url]
+https://skfb.ly/6AtAA
