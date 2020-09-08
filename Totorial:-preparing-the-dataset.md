@@ -9,4 +9,3 @@ The fossil record must be provided in the format of a data frame with 5 columns.
     1389             Canis_lupus  33.00 50.10 0.0144   a218
 
 
-https://skfb.ly/6AtAA
