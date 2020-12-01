@@ -21,7 +21,7 @@ If you get the following message:
     1: All                              
     2: CRAN packages only               
     3: None                             
-    4: backports (1.1.7 -> 1.1.8) [CRAN]
+    4: backports (x -> y) [CRAN]
     5: ......
     Enter one or more numbers, or an empty line to skip updates:
 
