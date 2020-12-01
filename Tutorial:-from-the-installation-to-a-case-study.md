@@ -3,6 +3,7 @@
 EcoPast (GPL-2) is the R software package that includes the MInOSSE method. You need to install it in order to run MInOSSE functions
 
 Instructions for installing EcoPast package with R versions >= 4.0.0
+Warning! We are encountering some problems with the new R version R version 4.0.3 and the latest version of sf, units, udunits2 and plotKML (v. 0.6-1). As regards the sf, units, udunits2 packages, this issue can be solved by first installing "udunits2" and then sf packages, as described by the lines below. As regards the latest version of plotKML, this is issue is restricted to some users only. Once completed the EcoPast sintallation, users can load the plotKML package and if they get a message error, they can remove this package, restart R and then manually install the last but one plotKML version downlodable at: https://cran.r-project.org/src/contrib/Archive/plotKML/plotKML_0.6-0.tar.gz
 
     install.packages("udunits2")    
     library(udunits2)
