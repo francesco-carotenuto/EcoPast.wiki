@@ -33,7 +33,7 @@ Then, it shows you the output made by a two-layers stack, with the first includi
 
 
 ### Mode 2: Setting a geographic extent by interactively drawing a polygon.
-### WARNING! We are currently having problems with the "locator" function of the package "graphics" and the latest version of RStudio, so we discourage using this method untill the locator's bug will be fixed. We apologize for this problem but it doesn't depend on us!
+### WARNING! We are currently having problems with the "locator" function of the package "graphics" and the latest version of RStudio, so, for now, we discourage using this method untill the locator's bug will be fixed. We apologize for this problem but it doesn't depend on us!
 
     map10<-mapofpast(Ma=10,domain="land",projection = "laea")
 
